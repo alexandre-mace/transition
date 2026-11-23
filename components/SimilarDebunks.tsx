@@ -10,6 +10,10 @@ const SimilarDebunks = ({
 }: {
   similarDebunks: DebunkType[];
 }) => {
+  if (similarDebunks.length === 0) {
+    return null;
+  }
+
   return (
     <section className={"container space-y-4"}>
       <h2 className={"text-lg font-bold sm:text-2xl"}>Découvrir également</h2>

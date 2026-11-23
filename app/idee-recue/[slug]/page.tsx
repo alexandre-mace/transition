@@ -21,8 +21,10 @@ export default async function Page({
     return null;
   }
 
-  const similarDebunks = debunks.filter((filterDebunk) =>
-    debunk.tags.some((tag) => filterDebunk.tags.includes(tag)),
+  const similarDebunks = debunks.filter(
+    (filterDebunk) =>
+      filterDebunk !== debunk &&
+      debunk.tags.some((tag) => filterDebunk.tags.includes(tag)),
   );
 
   return (
